@@ -31,7 +31,7 @@ journal rankings: ~/path/to/journal_rankings.csv
 
 ## Notes
 
-- These skills are designed for applied microeconomics and labor economics. They work for other fields but prompts and examples are biased toward that context.
+- These skills are designed for applied microeconomics and labor economics. They work well for me, but YMMV. They could work for other fields but prompts and examples are biased toward the applied micro context.
 - Use at your own risk. The DOI verification steps are explicit about what they check, but errors are possible — always verify citations before submitting.
 - Tested with Claude Sonnet 4.6 and Claude Opus 4.
 
